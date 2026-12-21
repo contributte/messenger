@@ -5,7 +5,7 @@ namespace Contributte\Messenger\DI\Utils;
 use Contributte\Messenger\DI\MessengerExtension;
 use Contributte\Messenger\DI\Pass\AbstractPass;
 use Contributte\Messenger\Exception\LogicalException;
-use Nette\DI\Definitions\Definition;
+use Nette\DI\Definition;
 use Nette\DI\Definitions\ServiceDefinition;
 use Nette\DI\Definitions\Statement;
 
